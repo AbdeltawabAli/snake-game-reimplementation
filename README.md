@@ -1,14 +1,33 @@
-# Snake: a grid game
+# Snake: A Grid Game
 
-A playable Snake game with a pure game-state model and a keyboard interface. Arrow keys steer; R restarts and Esc closes the window.
+A playable Snake game with independent board rules and a local Pygame interface.
 
-This is a fresh implementation of the project idea, not a copy of the earlier tutorial or Kaggle code. The notebook generates its own demo inputs, and any reported scores describe that demo only.
+## How it works
+
+1. Store the trail, direction, food, and end state as the board model.
+2. Advance the board one step at a time, checking collision, growth, and food placement.
+3. Use the optional Pygame window for keyboard-driven play.
 
 ## Run locally
 
-```sh
-python -m pip install notebook pygame-ce
-jupyter notebook snake-game-reimplementation.ipynb
-```
+**Stack:** Python, Jupyter Notebook, Python standard library, pygame-ce.
 
-Run the cells from top to bottom. No data download, saved output, or credentials are included.
+1. Download or clone this repository and open its folder in a terminal.
+2. Install dependencies, then open the notebook:
+
+   ```bash
+   python -m pip install notebook pygame-ce
+   jupyter notebook snake-game-reimplementation.ipynb
+   ```
+
+3. Run the cells from top to bottom. No separate dataset is required.
+
+## Repository layout
+
+- [`snake-game-reimplementation.ipynb`](snake-game-reimplementation.ipynb): Project notebook.
+
+## Scope
+
+The notebook checks game rules without opening a window. Uncomment `launch()` in the last cell from a local graphical Python session to play. Use arrow keys to steer, R to restart, and Esc to exit.
+
+This notebook is a fresh educational reimplementation of the project idea. It does not include copied tutorial code, credentials, or saved results.
